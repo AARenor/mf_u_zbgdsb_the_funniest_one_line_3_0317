@@ -6,7 +6,7 @@ TEXT = "I dropped your call so the toaster could finish its thought. It was only
 
 
 def output_dir() -> Path:
-    return Path(os.environ.get("MAKEFUN_OUTPUT_DIR") or "/output")
+    return Path(os.environ.get("MAKEFUN_OUTPUT_DIR") or os.environ.get("OUTPUT_DIR") or "/output")
 
 
 def main() -> None:
